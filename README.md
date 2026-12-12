@@ -1,6 +1,6 @@
 # 作业三：工程心理学学习智能体「小注」
 
-> 公开链接：
+> 公开链接：https://github.com/BNU-EngPsy-Fall26/xuejinkang-202411061053-hw3
 > 项目码：4576W4（公开）。
 
 ## 1. 定义（DEFINE）
